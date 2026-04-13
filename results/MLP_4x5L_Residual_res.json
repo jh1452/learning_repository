@@ -1,0 +1,131 @@
+{
+    "model": "MLP_4x5L_Residual",
+    "optimzer": "Adam",
+    "loss function": "CrossEntropy Loss",
+    "learning rate": 0.0001,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epoch": 20,
+    "epoch1": {
+        "train loss": 1.6170439647674562,
+        "train accuracy": 0.8514,
+        "test loss": 1.5461905143737793,
+        "test accuracy": 0.9231
+    },
+    "epoch2": {
+        "train loss": 1.5258266644795735,
+        "train accuracy": 0.9369666666666666,
+        "test loss": 1.5318758888244628,
+        "test accuracy": 0.9369
+    },
+    "epoch3": {
+        "train loss": 1.516382940419515,
+        "train accuracy": 0.9457166666666666,
+        "test loss": 1.5320974403381347,
+        "test accuracy": 0.9365
+    },
+    "epoch4": {
+        "train loss": 1.5146809197743734,
+        "train accuracy": 0.9472,
+        "test loss": 1.5333530601501464,
+        "test accuracy": 0.9343
+    },
+    "epoch5": {
+        "train loss": 1.5148575445810954,
+        "train accuracy": 0.94725,
+        "test loss": 1.5297989288330078,
+        "test accuracy": 0.9379
+    },
+    "epoch6": {
+        "train loss": 1.5153648340861003,
+        "train accuracy": 0.9465,
+        "test loss": 1.5267915802001952,
+        "test accuracy": 0.9414
+    },
+    "epoch7": {
+        "train loss": 1.5187541697184246,
+        "train accuracy": 0.9429166666666666,
+        "test loss": 1.528374747467041,
+        "test accuracy": 0.9397
+    },
+    "epoch8": {
+        "train loss": 1.5165928897857666,
+        "train accuracy": 0.9451666666666667,
+        "test loss": 1.5279626274108886,
+        "test accuracy": 0.9403
+    },
+    "epoch9": {
+        "train loss": 1.5153883734385172,
+        "train accuracy": 0.9465,
+        "test loss": 1.5205919052124024,
+        "test accuracy": 0.9472
+    },
+    "epoch10": {
+        "train loss": 1.515585386657715,
+        "train accuracy": 0.9464166666666667,
+        "test loss": 1.5229154350280762,
+        "test accuracy": 0.9448
+    },
+    "epoch11": {
+        "train loss": 1.5131302829742432,
+        "train accuracy": 0.9488166666666666,
+        "test loss": 1.522474560546875,
+        "test accuracy": 0.9453
+    },
+    "epoch12": {
+        "train loss": 1.5149533349355062,
+        "train accuracy": 0.9467666666666666,
+        "test loss": 1.5184772323608398,
+        "test accuracy": 0.9496
+    },
+    "epoch13": {
+        "train loss": 1.5133735346476238,
+        "train accuracy": 0.9483333333333334,
+        "test loss": 1.525487912750244,
+        "test accuracy": 0.9424
+    },
+    "epoch14": {
+        "train loss": 1.5084799728393554,
+        "train accuracy": 0.9532833333333334,
+        "test loss": 1.521502899169922,
+        "test accuracy": 0.9469
+    },
+    "epoch15": {
+        "train loss": 1.506369559987386,
+        "train accuracy": 0.9556,
+        "test loss": 1.5237276245117188,
+        "test accuracy": 0.9444
+    },
+    "epoch16": {
+        "train loss": 1.5046676873524985,
+        "train accuracy": 0.9571,
+        "test loss": 1.5201844947814942,
+        "test accuracy": 0.9477
+    },
+    "epoch17": {
+        "train loss": 1.5053278491973876,
+        "train accuracy": 0.95655,
+        "test loss": 1.51737640914917,
+        "test accuracy": 0.9503
+    },
+    "epoch18": {
+        "train loss": 1.5012230880737305,
+        "train accuracy": 0.9607333333333333,
+        "test loss": 1.5130955764770508,
+        "test accuracy": 0.9549
+    },
+    "epoch19": {
+        "train loss": 1.499810761896769,
+        "train accuracy": 0.9621,
+        "test loss": 1.5232897941589356,
+        "test accuracy": 0.9439
+    },
+    "epoch20": {
+        "train loss": 1.499885156885783,
+        "train accuracy": 0.96205,
+        "test loss": 1.507322785949707,
+        "test accuracy": 0.9611
+    },
+    "training time per epoch": 49.91937606334686,
+    "testing time per epoch": 3.077725648880005
+}
