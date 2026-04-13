@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 深度 MLP 实验：深层全连接网络在 MNIST 上的训练与消融研究
 
 > 本项目从零开始手动实现了 MLP（多层感知机）的核心组件（Linear、ReLU、BatchNorm），并在 MNIST 手写数字识别任务上，系统性地探究了 **网络深度、残差连接、Batch Normalization、权重初始化策略、学习率** 等因素对深层 MLP 训练的影响。
@@ -443,3 +444,7 @@ $$\theta_{t+1} = \theta_t - \frac{\alpha}{\sqrt{\hat{v}_t} + \epsilon} \hat{m}_t
 ## 许可证
 
 本项目仅用于学术研究与学习目的。
+=======
+# learning_repository
+learning
+>>>>>>> 73151597acef5aa8f11525b2a2354afb1d8446bf
